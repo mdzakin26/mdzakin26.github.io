@@ -153,6 +153,7 @@ h6 {
   overflow-y: auto;
   z-index: 997;
   min-width: 200px;
+  pointer-events: none;
 }
 
 @media (max-width: 1199px) {
@@ -195,6 +196,7 @@ h6 {
   right: 15px;
   z-index: 9999;
   transition: background-color 0.3s;
+  pointer-events: auto;
 }
 
 .header .header-toggle:hover {
@@ -208,6 +210,7 @@ h6 {
 .navmenu {
   padding: 0;
   z-index: 9997;
+  pointer-events: auto;
 }
 
 .navmenu ul {
